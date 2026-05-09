@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghala Abdullah - Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(180deg, #000000, #0f0f1a);
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .main-container {
+            width: 90%;
+            max-width: 500px;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .welcome-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #6c5ce7;
+            text-transform: uppercase;
+        }
+
+        .university-logo {
+            width: 180px;
+            margin: 25px 0;
+            border-radius: 10px;
+            filter: drop-shadow(0 0 10px rgba(108, 92, 231, 0.7));
+        }
+
+        .personal-details {
+            font-size: 1.1rem;
+            color: #ddd;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .section-heading {
+            font-size: 1.5rem;
+            color: #6c5ce7;
+            margin: 30px 0 15px;
+        }
+
+        .cert-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .cert-item {
+            background: #151515;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #6c5ce7;
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .cert-item:hover {
+            background: #a29bfe;
+            color: black;
+            transform: translateY(-5px);
+        }
+
+        .hobbies-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .hobbies-list li {
+            background: rgba(108, 92, 231, 0.1);
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .social-row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .social-link {
+            background: #222;
+            padding: 8px 15px;
+            border-radius: 20px;
+            color: white;
+            text-decoration: none;
+            border: 1px solid #444;
+            font-size: 0.85rem;
+        }
+
+        .social-link:hover {
+            background: #6c5ce7;
+        }
+
+        .thank-you {
+            font-size: 2rem;
+            color: #6c5ce7;
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 500px) {
+            .welcome-title {
+                font-size: 2rem;
+            }
+
+            .thank-you {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <h1 class="welcome-title">Welcome</h1>
+
+    <!-- صورة الجامعة -->
+    <img src="jazan_logo.png" alt="Jazan University Logo" class="university-logo">
+
+    <!-- معلومات -->
+    <div class="personal-details">
+        Hello! I am Ghala Abdullah Abu Omren<br>
+        My Student ID is 202607706<br>
+        I am a student of Jazan University<br>
+        Level 2 - Second Semester
+    </div>
+
+    <!-- الشهادات -->
+    <h2 class="section-heading">Certificates</h2>
+
+    <div class="cert-stack">
+        <a href="Aramco_2023.pdf" target="_blank" class="cert-item">
+            Aramco Summer Program 2023
+        </a>
+
+        <a href="Raed_Basic.pdf" target="_blank" class="cert-item">
+            Raed Basic Certificate
+        </a>
+    </div>
+
+    <!-- الهوايات -->
+    <h2 class="section-heading">Hobbies</h2>
+
+    <ul class="hobbies-list">
+        <li>Archery</li>
+        <li>Swimming</li>
+        <li>Reading</li>
+    </ul>
+
+    <!-- التواصل -->
+    <h2 class="section-heading">Contact</h2>
+
+    <div class="personal-details">
+        Email: 202607706@stu.jazanu.edu.sa<br>
+        Phone: +966 50 000 0000
+    </div>
+
+    <h1 class="thank-you">THANK YOU</h1>
+
+</div>
+
+</body>
+</html>
